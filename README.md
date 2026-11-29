@@ -16,6 +16,9 @@ to get better solutions in my software projects, so let's achieve that `O(n)`.
 |Codeforces|[939A - Love Triangle](https://codeforces.com/problemset/problem/939/A)|Graphs|`O(n)`|[C++](https://github.com/mososNicolas/competitive-programing/blob/main/graphs/cf-939A-love-triangle.cpp)|
 |Codeforces|[1676A - Lucky?](https://codeforces.com/problemset/problem/1676/A)|Implementation|`O(1)`|[C++](https://github.com/mososNicolas/competitive-programming/blob/main/implementation/cf-1676A-lucky%3F.cpp)|
 |Codeforces|[2290C - Books on a shelf](https://codeforces.com/contest/2290/problem/C)|Two pointers|`O(nLogn)`|[C++](https://github.com/mososNicolas/competitive-programming/blob/main/two-pointers/cf-2290C-books-on-a-shelf.cpp)|
+|Codeforces|[2060C - Game of Mathletes](https://codeforces.com/contest/2060/problem/C)|Two pointers|`O(nlogn)`|[C++](https://github.com/mososNicolas/competitive-programming/blob/main/two-pointers/cf-2060C-game-of-mathletes.cpp)|
+|Codeforces|[1896B - AB Flipping](https://codeforces.com/contest/1896/problem/B)|Two pointers|`O(n)`|[C++](https://github.com/mososNicolas/competitive-programming/blob/main/two-pointers/cf-1896B-ab-flipping.cpp)|
+
 
 
 
